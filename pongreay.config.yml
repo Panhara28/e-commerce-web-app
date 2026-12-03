@@ -3,7 +3,7 @@ healthPath: /health
 
 environments:
   production:
-    server: deploy@167.71.203.244
+    server: deploy@167.71.197.222
     branch: main
     appName: tsport-admin
     imageName: tsport-admin
